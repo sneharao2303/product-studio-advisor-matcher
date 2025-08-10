@@ -16,7 +16,7 @@ TOP_K = int(os.getenv("TOP_K", "10"))
 ADVISOR_PATH = os.getenv("ADVISOR_PATH", os.path.join(os.path.dirname(__file__), "advisors.json"))
 EMBED_CACHE = os.getenv("EMBED_CACHE", os.path.join(os.path.dirname(__file__), "embeddings", "advisor_embeddings.json"))
 
-client = OpenAI(api_key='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')
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 app = Flask(__name__)
 
