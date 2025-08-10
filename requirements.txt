@@ -1,0 +1,6 @@
+flask
+requests
+beautifulsoup4
+pdfminer.six
+numpy
+openai>=1.30.0
